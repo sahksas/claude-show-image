@@ -1,0 +1,9 @@
+{
+  "name": "show-image",
+  "version": "0.1.0",
+  "description": "Shows the images Claude reads or a command writes inline in the conversation, with a link to open each one",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "sahksas"
+  }
+}

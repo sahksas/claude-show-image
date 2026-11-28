@@ -1,0 +1,13 @@
+{
+  "name": "show-image",
+  "description": "Pictures inline in the Claude Code conversation",
+  "owner": {
+    "name": "sahksas"
+  },
+  "plugins": [
+    {
+      "name": "show-image",
+      "source": "./"
+    }
+  ]
+}
