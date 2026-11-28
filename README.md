@@ -2,6 +2,8 @@
 
 A Claude Code plugin that shows images inline in the conversation, as pictures in your terminal.
 
+![A photo shown inline in Claude Code, with an Open link under it](docs/screenshot.png)
+
 - An image Claude reads with the Read tool is shown to you too.
 - An image file a Bash command writes and names, such as one saved with `curl -o`, is shown when the
   command finishes. At most 4 per command.
@@ -43,4 +45,5 @@ network.
 
 ## License
 
-MIT
+MIT. The photo in the screenshot is by [Jess Loiterton](https://www.pexels.com/@jess-vide) on
+[Pexels](https://www.pexels.com/photo/rock-mountains-on-blue-sea-at-sunset-5232444/).
